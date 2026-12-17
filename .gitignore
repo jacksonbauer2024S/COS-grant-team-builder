@@ -1,0 +1,22 @@
+# Secrets: never commit the real environment file.
+.env
+
+# Generated artifacts: rebuilding these is cheaper than committing them.
+data/chroma/
+data/cache/
+logs/
+
+# Course-provided data downloads (see README "Data" section).
+data/*.csv
+
+# Course assignment materials (not part of the application).
+mid_term_project_reqs_and_arch_jacksonbauer.pdf
+mid_term_project_reqs_and_arch_jacksonbauer.qmd
+PHASE_PROMPTS.md
+AGENTS.md
+
+# Python runtime artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

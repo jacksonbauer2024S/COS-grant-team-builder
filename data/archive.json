@@ -1,0 +1,79 @@
+{
+  "archived": [
+    {
+      "agency": "Defense Health Agency Contracting Activity - DHACA",
+      "agency_code": "DOD-AMRAA",
+      "archived_at": "2026-10-23T00:54:05.363949Z",
+      "cfda_list": [
+        "12.420"
+      ],
+      "close_date": "2026-10-21",
+      "doc_type": "synopsis",
+      "number": "HT942526MBRPPCRA",
+      "open_date": "2026-05-21",
+      "opp_id": "362248",
+      "status": "posted",
+      "title": "DoW Military Burn, Patient-Centered Research Award"
+    },
+    {
+      "agency": "Defense Health Agency Contracting Activity - DHACA",
+      "agency_code": "DOD-AMRAA",
+      "archived_at": "2026-10-23T00:54:05.363949Z",
+      "cfda_list": [
+        "12.420"
+      ],
+      "close_date": "2026-10-21",
+      "doc_type": "synopsis",
+      "number": "HT942526MBRPTTDA",
+      "open_date": "2026-05-21",
+      "opp_id": "362252",
+      "status": "posted",
+      "title": "DoW Military Burn, Technology/Therapeutic Development Award"
+    },
+    {
+      "agency": "Defense Health Agency Contracting Activity - DHACA",
+      "agency_code": "DOD-AMRAA",
+      "archived_at": "2026-10-23T00:54:05.363949Z",
+      "cfda_list": [
+        "12.420"
+      ],
+      "close_date": "2026-10-21",
+      "doc_type": "synopsis",
+      "number": "HT942526MBRPDA",
+      "open_date": "2026-05-21",
+      "opp_id": "362254",
+      "status": "posted",
+      "title": "DoW Military Burn, Discovery Award"
+    },
+    {
+      "agency": "Bureau of Justice Assistance",
+      "agency_code": "USDOJ-OJP-BJA",
+      "archived_at": "2026-10-23T00:54:05.363949Z",
+      "cfda_list": [
+        "16.608"
+      ],
+      "close_date": "2026-10-21",
+      "doc_type": "synopsis",
+      "number": "O-BJA-2026-172727",
+      "open_date": "2026-09-25",
+      "opp_id": "363959",
+      "status": "posted",
+      "title": "BJA FY 2026 Tribal Justice Training and Technical Assistance Program"
+    },
+    {
+      "agency": "Bureau of Justice Assistance",
+      "agency_code": "USDOJ-OJP-BJA",
+      "archived_at": "2026-10-23T00:54:05.363949Z",
+      "cfda_list": [
+        "16.812"
+      ],
+      "close_date": "2026-10-21",
+      "doc_type": "synopsis",
+      "number": "O-BJA-2026-172795",
+      "open_date": "2026-10-09",
+      "opp_id": "364050",
+      "status": "posted",
+      "title": "BJA FY 2026 Invited to Apply- Medicaid and Corrections Program"
+    }
+  ]
+}

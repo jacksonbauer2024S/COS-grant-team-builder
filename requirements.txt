@@ -1,0 +1,12 @@
+# Pinned to the versions verified in the ads_5984 environment on 2026-10-20.
+chromadb==1.1.1
+numpy==2.4.5
+openai==2.37.0
+pandas==3.0.3
+pydantic==2.12.5
+pytest==9.1.1
+python-dotenv==1.2.2
+PyYAML==6.0.3
+requests==2.34.2
+sentence-transformers==5.5.0
+streamlit==1.58.0

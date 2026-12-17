@@ -1,0 +1,32 @@
+# Retrieval and embedding settings.
+# The embedding model is pinned so every rebuild uses the same vector space.
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+top_k: 10
+rrf_k: 60
+
+# Team sizing. The default team is exactly five faculty members.
+team_size_min: 5
+team_size_max: 5
+
+# Final per-requirement score weights. These must sum to 1.0.
+scoring:
+  semantic: 0.50
+  recency: 0.15
+  citations: 0.15
+  h_index: 0.10
+  prestige: 0.10
+
+# Exponential recency decay half-life used when weighting publications.
+recency_half_life_years: 5
+
+# Hard ceilings enforced by core/llm.py. Exceeding a cap raises an error
+# instead of silently spending more tokens.
+max_llm_calls_per_build: 8
+max_llm_calls_per_chat_turn: 6
+
+# LLM request behavior. Temperature 0 and a fixed seed are part of the
+# reproducibility contract.
+llm_temperature: 0.0
+llm_seed: 0
+llm_max_validation_retries: 2
+llm_timeout_seconds: 120
